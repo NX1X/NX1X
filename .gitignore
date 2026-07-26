@@ -1,0 +1,12 @@
+# Editor / tooling
+.vscode/
+.obsidian/
+
+# Local automation and agent config
+.github/
+.claude/
+CLAUDE.md
+
+# OS
+.DS_Store
+Thumbs.db
