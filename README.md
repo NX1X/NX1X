@@ -22,16 +22,14 @@ My name is Eden, and online I go by **NX1X**. I'm a multidisciplinary engineer w
 
 ## Projects I Maintain
 
-**Security** - [Egret](https://github.com/NX1X/Egret) · [Egret Nest Dashboard](https://github.com/NX1X/Egret-Nest-Dashboard) · [pfSentinel](https://github.com/NX1X/pfSentinel) · [pfsense-geo-block](https://github.com/NX1X/pfsense-geo-block) · [Windows Privacy Toolkit](https://github.com/NX1X/Windows-Privacy-Toolkit)
-
-**GitHub Actions** - [Cloudflare WARP](https://github.com/NX1X/Cloudflare-WARP-action) · [Cloudflare Tunnel SSH](https://github.com/NX1X/cloudflare-tunnel-ssh-action) · [Cloudflare R2 Backup](https://github.com/NX1X/Cloudflare-R2-backup-action)
-
-**Homelab & Self-Hosting** - [homelab](https://github.com/NX1X/homelab) · [proxmox-slack-monitor](https://github.com/NX1X/proxmox-slack-monitor) · [self-hosted-ghost-blog](https://github.com/NX1X/self-hosted-ghost-blog)
-
-**[NXTools](https://nx1xlab.dev/nxtools)** - [OpenCarIL](https://github.com/NX1X/OpenCarIL) · [OpenTaxMap](https://github.com/NX1X/OpenTaxMap) · [EasyConvert](https://github.com/NX1X/EasyConvert) · [yt-dlp-studio](https://github.com/NX1X/yt-dlp-studio)
+| Category | Projects |
+|---|---|
+| **Security** | [Egret](https://github.com/NX1X/Egret) · [Egret Nest Dashboard](https://github.com/NX1X/Egret-Nest-Dashboard) · [pfSentinel](https://github.com/NX1X/pfSentinel) · [pfsense-geo-block](https://github.com/NX1X/pfsense-geo-block) · [Windows Privacy Toolkit](https://github.com/NX1X/Windows-Privacy-Toolkit) |
+| **GitHub Actions** | [Cloudflare WARP](https://github.com/NX1X/Cloudflare-WARP-action) · [Cloudflare Tunnel SSH](https://github.com/NX1X/cloudflare-tunnel-ssh-action) · [Cloudflare R2 Backup](https://github.com/NX1X/Cloudflare-R2-backup-action) |
+| **Homelab & Self-Hosting** | [homelab](https://github.com/NX1X/homelab) · [proxmox-slack-monitor](https://github.com/NX1X/proxmox-slack-monitor) · [self-hosted-ghost-blog](https://github.com/NX1X/self-hosted-ghost-blog) |
+| **[NXTools](https://nx1xlab.dev/nxtools)** | [OpenCarIL](https://github.com/NX1X/OpenCarIL) · [OpenTaxMap](https://github.com/NX1X/OpenTaxMap) · [EasyConvert](https://github.com/NX1X/EasyConvert) · [yt-dlp-studio](https://github.com/NX1X/yt-dlp-studio) |
 
 More at **[nx1xlab.dev/projects](https://nx1xlab.dev/projects)**
-
 
 ### Community Contributions
 
