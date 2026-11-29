@@ -53,7 +53,7 @@ My name is Eden, and online I go by **NX1X**. I'm a multidisciplinary engineer w
 ### [NXTools](https://nx1xlab.dev/nxtools)
 | Project | Description |
 |---|---|
-| [OpenCarIL](https://github.com/NX1X/OpenCarIL) | Search Israel's public vehicle data - license plate, VIN, recalls, and registration, refreshed daily |
+| [OpenCarIL](https://github.com/NX1X/OpenCarIL) *(archived)* | Search Israel's public vehicle data - license plate, VIN, recalls, and registration |
 | [OpenTaxMap](https://github.com/NX1X/OpenTaxMap) | Interactive map of Israeli localities eligible for the periphery income-tax credit |
 | [YT-DLP Studio](https://github.com/NX1X/yt-dlp-studio) | Desktop GUI for yt-dlp on Windows and Linux |
 
