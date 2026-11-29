@@ -1,6 +1,6 @@
 # Hey there! My name is Eden, and online I go by NX1X
 
-**DevOps Engineer, Ex-SysAdmin | Security-Minded | Builder**
+**DevOps Engineer | Security-Focused | Open-Source Builder**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edenporat)
 [![Website](https://img.shields.io/badge/Website-FF7139?style=flat-square&logo=google-chrome&logoColor=white)](https://nx1xlab.dev)
@@ -16,18 +16,46 @@
 
 My name is Eden, and online I go by **NX1X**. I'm a multidisciplinary engineer who believes in learning with a holistic approach. I'm eager to understand not just the "how" but the "why" behind technologies. This curiosity drives me to create solutions that are not only functional but meaningful.
 
-**NX1X LAB** is my digital laboratory: a space for experimenting with technology, building tools, creating inventions, writing guides, and sharing thoughts about tech.
+**NX1X LAB** is my R&D lab and digital laboratory: a multi-node infrastructure run with production rules, and a space for building tools, creating inventions, writing guides, and sharing thoughts about tech.
 
 **Code** published here reflects public open source projects I build and maintain.
 
 ## Projects I Maintain
 
-| Category | Projects |
+### CI/CD & Supply-Chain Security
+| Project | Description |
 |---|---|
-| **Security** | [Egret](https://github.com/NX1X/Egret) · [Egret Nest Dashboard](https://github.com/NX1X/Egret-Nest-Dashboard) · [pfSentinel](https://github.com/NX1X/pfSentinel) · [pfsense-geo-block](https://github.com/NX1X/pfsense-geo-block) · [Windows Privacy Toolkit](https://github.com/NX1X/Windows-Privacy-Toolkit) · [NETMapper](https://github.com/NX1X/NETMapper) |
-| **GitHub Actions** | [Cloudflare WARP](https://github.com/NX1X/Cloudflare-WARP-action) · [Cloudflare Tunnel SSH](https://github.com/NX1X/cloudflare-tunnel-ssh-action) · [Cloudflare R2 Backup](https://github.com/NX1X/Cloudflare-R2-backup-action) |
-| **Homelab & Self-Hosting** | [homelab](https://github.com/NX1X/homelab) · [proxmox-slack-monitor](https://github.com/NX1X/proxmox-slack-monitor) · [self-hosted-ghost-blog](https://github.com/NX1X/self-hosted-ghost-blog) |
-| **[NXTools](https://nx1xlab.dev/nxtools)** | [OpenCarIL](https://github.com/NX1X/OpenCarIL) · [OpenTaxMap](https://github.com/NX1X/OpenTaxMap) · [EasyConvert](https://github.com/NX1X/EasyConvert) · [yt-dlp-studio](https://github.com/NX1X/yt-dlp-studio) · [OpenMila](https://github.com/NX1X/OpenMila) |
+| [Egret](https://github.com/NX1X/Egret) | Runtime security agent for CI/CD and Linux hosts - egress filtering and network, process, and file monitoring |
+| [Egret Nest Dashboard](https://github.com/NX1X/Egret-Nest-Dashboard) | Self-hosted dashboard for Egret run reports |
+
+### GitHub Actions
+| Project | Description |
+|---|---|
+| [Cloudflare WARP](https://github.com/NX1X/Cloudflare-WARP-action) | Connect GitHub Actions runners to a Cloudflare Zero Trust network |
+| [Cloudflare Tunnel SSH](https://github.com/NX1X/cloudflare-tunnel-ssh-action) | Zero-trust SSH from CI/CD through Cloudflare Tunnel - no open port 22 |
+| [Cloudflare R2 Backup](https://github.com/NX1X/Cloudflare-R2-backup-action) | Backups to Cloudflare R2 with retention and integrity verification |
+
+### Network & Infrastructure Security
+| Project | Description |
+|---|---|
+| [pfSentinel](https://github.com/NX1X/pfSentinel) | Automated pfSense backup and monitoring, with encryption at rest and alerts |
+| [pfsense-geo-block](https://github.com/NX1X/pfsense-geo-block) | Country-based geo-blocking with pfBlockerNG and daily Slack reports |
+| [NETMapper](https://github.com/NX1X/NETMapper) | Self-hosted network discovery, inventory, and topology - with a read-only AI assistant over your own data |
+| [Windows Privacy Toolkit](https://github.com/NX1X/Windows-Privacy-Toolkit) | PowerShell toolkit to audit and harden Windows privacy settings |
+
+### R&D Lab & Self-Hosting
+| Project | Description |
+|---|---|
+| [nx1x-lab](https://github.com/NX1X/nx1x-lab) | My R&D lab - infrastructure as code and security by design |
+| [proxmox-slack-monitor](https://github.com/NX1X/proxmox-slack-monitor) | Real-time Proxmox cluster monitoring with Slack alerts |
+| [self-hosted-ghost-blog](https://github.com/NX1X/self-hosted-ghost-blog) | Production-ready Ghost CMS with Docker Compose and nginx |
+
+### [NXTools](https://nx1xlab.dev/nxtools)
+| Project | Description |
+|---|---|
+| [OpenCarIL](https://github.com/NX1X/OpenCarIL) | Search Israel's public vehicle data - license plate, VIN, recalls, and registration, refreshed daily |
+| [OpenTaxMap](https://github.com/NX1X/OpenTaxMap) | Interactive map of Israeli localities eligible for the periphery income-tax credit |
+| [yt-dlp-studio](https://github.com/NX1X/yt-dlp-studio) | Desktop GUI for yt-dlp on Windows and Linux |
 
 More at **[nx1xlab.dev/projects](https://nx1xlab.dev/projects)**
 
