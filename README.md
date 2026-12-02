@@ -1,7 +1,3 @@
-# Hey there! My name is Eden, and online I go by NX1X
-
-**DevOps Engineer | Security-Focused | Open-Source Builder**
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edenporat)
 [![Website](https://img.shields.io/badge/Website-FF7139?style=flat-square&logo=google-chrome&logoColor=white)](https://nx1xlab.dev)
 [![Blog](https://img.shields.io/badge/Blog-FF7139?style=flat-square&logo=blogger&logoColor=white)](https://blog.nx1xlab.dev)
